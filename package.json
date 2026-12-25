@@ -1,0 +1,15 @@
+{
+  "name": "simple-video-server-exe",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Windows 原生小体积局域网视频服务器（单文件 exe）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-concurrency=1 test/acceptance.test.mjs test/cli.test.mjs test/compatibility.test.mjs test/connection.test.mjs test/filesystem.test.mjs test/http.test.mjs test/logging.test.mjs test/robustness.test.mjs",
+    "test:network": "node --test --test-concurrency=1 test/network.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

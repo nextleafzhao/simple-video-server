@@ -1,0 +1,16 @@
+# 构建产物与中间目录
+/build/
+/dist/
+
+# 本地依赖与 npm 调试日志
+/node_modules/
+npm-debug.log*
+
+# 运行时重定向日志及编辑器、系统临时文件
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
